@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F44336"
+    android:orientation="vertical"
+    android:padding="10dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sokogarden _ Buy &amp; Sell online"
+        android:textSize="30sp"
+        android:textStyle="bold|italic"
+        android:textAlignment="center"
+        android:padding="20dp"
+        android:background="@drawable/background"
+        android:layout_margin="10dp"
+        android:textColor="#fff"
+        />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hello customer"
+        android:textAlignment="center"
+        android:layout_margin="10dp"
+        android:id="@+id/username_txt"
+        android:textSize="24sp"
+        android:textColor="#fff"
+        android:textStyle="bold|italic"/>
+
+    <com.google.android.gms.ads.AdView
+
+        android:id="@+id/adview"
+        app:adSize="BANNER"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        app:adUnitId="ca-app-pub-2564728430050123/2828254212"/>
+
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="10dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="About us"
+                android:textColor="#000"
+                android:backgroundTint="#fff"
+                android:textSize="24sp"
+                android:padding="15dp"
+
+                android:layout_margin="10dp"
+                android:id="@+id/about"/>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Contact us"
+                android:textColor="#000"
+                android:backgroundTint="#fff"
+                android:textSize="24sp"
+                android:padding="15dp"
+                android:layout_margin="10dp"
+                android:id="@+id/contact"/>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sign in"
+                android:textColor="#000"
+                android:backgroundTint="#fff"
+                android:textSize="24sp"
+                android:padding="15dp"
+                android:layout_margin="10dp"
+                android:id="@+id/signin"/>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sign up"
+                android:textColor="#000"
+                android:backgroundTint="#fff"
+                android:textSize="24sp"
+                android:padding="15dp"
+                android:layout_margin="10dp"
+                android:id="@+id/signup"/>
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Logout"
+                android:textColor="#000"
+                android:backgroundTint="#fff"
+                android:textSize="24sp"
+                android:padding="15dp"
+                android:layout_margin="10dp"
+                android:id="@+id/logout"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <ProgressBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/progress_bar"
+        android:indeterminateTint="#3F51B5"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/recycler_view"
+        tools:listitem="@layout/single_item"/>
+
+</LinearLayout>
