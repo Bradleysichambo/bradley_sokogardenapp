@@ -1,12 +1,16 @@
 package com.example.bradley_sokogardenapp
 
+import android.content.Intent
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import android.widget.ImageView
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+
 
 class SplashActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -25,10 +29,15 @@ class SplashActivity : AppCompatActivity() {
 
 
         splashImg.alpha =0f
-        splashImg.animate().alpha(1f).setDuration(3000)
+        splashImg.animate().alpha(1f).setDuration(3000).start()
 
+        splashImg.alpha =0f
+        splashTxt.animate().alpha(1f).setDuration(3000).start()
 
-
-
+        Handler(Looper.getMainLooper()).postDelayed({
+            val intent = Intent(applicationContext, MainActivity::class.java)
+            startActivity(intent)
+            finish()//prevent the user from seeing splash after clicking back on the UI
+        },5000)
     }
 }
