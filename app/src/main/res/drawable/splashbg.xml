@@ -5,6 +5,6 @@
         android:startColor="#140638"
         android:endColor="#3C292C"
         android:centerColor="#6D0D0D"
-        android:angle="50"/>
+        android:angle="45"/>
 
 </shape>
